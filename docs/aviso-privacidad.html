@@ -217,7 +217,7 @@
             <div class="logo">📱</div>
             <h1>Aviso de Privacidad</h1>
             <p class="subtitle">Datos Rápidos - Aplicación Móvil Android</p>
-            <p class="subtitle">Versión 2.0 | Última actualización: 12 de septiembre de 2026</p>
+            <p class="subtitle">Versión 2.1 | Última actualización: 24 de diciembre de 2026</p>
         </div>
 
         <div class="section">
@@ -237,16 +237,16 @@
             </ul>
 
             <h3>2.2 Almacenamiento Local</h3>
-            <p>Toda la información del usuario se almacena <strong>exclusivamente en el dispositivo</strong> utilizando la base de datos local Room Database. <strong>El contenido del usuario &mdash;notas, archivos, imágenes, credenciales&mdash; NO se envía a servidores externos ni se comparte con terceros.</strong></p>
-            <p>La aplicación <strong>sí utiliza conexión a internet</strong> para una única finalidad: mostrar los anuncios de Google AdMob que permiten mantenerla gratuita. En esa conexión se transmiten a Google datos técnicos del dispositivo, nunca el contenido del usuario. La sección 11 lo detalla.</p>
+            <p>Toda la información del usuario se almacena <strong>en el dispositivo</strong>, en el área privada de la aplicación. <strong>El desarrollador no recibe el contenido del usuario &mdash;notas, archivos, imágenes, credenciales&mdash; ni lo comparte con terceros.</strong> Aparte de lo que el usuario comparta, solo puede salir del teléfono la copia que hace Android, que describe la sección 2.3.</p>
+            <p>La aplicación <strong>sí utiliza conexión a internet</strong> para una única finalidad: gestionar y mostrar los anuncios de Google AdMob que permiten mantenerla gratuita. En esa conexión se transmiten a Google datos técnicos del dispositivo, nunca el contenido del usuario. La sección 11 lo detalla.</p>
 
-            <h3>2.3 Detección de Reinstalación (Nuevo en v1.3.0)</h3>
-            <p>La aplicación incluye un sistema inteligente de detección de reinstalación que:</p>
+            <h3>2.3 Copia de seguridad de Android</h3>
+            <p>Si el usuario tiene activada la copia de seguridad de Android, el sistema puede incluir en ella los datos de la aplicación: notas, archivos, credenciales cifradas y configuración.</p>
             <ul>
-                <li><strong>Detecta automáticamente</strong> cuando la aplicación ha sido desinstalada y reinstalada</li>
-                <li><strong>Limpia automáticamente</strong> los datos de usuario anteriores para permitir un registro nuevo</li>
-                <li><strong>Garantiza la privacidad</strong> eliminando datos residuales de instalaciones anteriores</li>
-                <li><strong>No requiere intervención del usuario</strong> - funciona de forma transparente</li>
+                <li>La copia la hace Android y se guarda en <strong>la cuenta de Google del propio usuario</strong>. El desarrollador no tiene acceso a ella</li>
+                <li>Android también puede pasar esos datos a un teléfono nuevo cuando se configura a partir del anterior</li>
+                <li>El usuario puede desactivarla o borrarla en los ajustes de copia de seguridad de su teléfono o de su cuenta de Google</li>
+                <li>Al desinstalar la aplicación, los datos se borran del teléfono, pero la copia sigue en la cuenta de Google hasta que el usuario la borre o Google la elimine</li>
             </ul>
         </div>
 
@@ -266,9 +266,9 @@
             <p>La aplicación implementa las siguientes medidas de seguridad:</p>
             <ul>
                 <li><strong>Autenticación biométrica:</strong> Huella dactilar o reconocimiento facial</li>
-                <li><strong>Cifrado local:</strong> Datos sensibles protegidos con criptografía</li>
+                <li><strong>Cifrado de las credenciales:</strong> El usuario, la contraseña, la pregunta de seguridad y el PIN se guardan cifrados</li>
+                <li><strong>Notas y archivos sin cifrar:</strong> Se guardan en el área privada de la aplicación, a la que otras aplicaciones no tienen acceso, pero la aplicación no los cifra. No deben guardarse en ella contraseñas ni claves de banco</li>
                 <li><strong>Base de datos segura:</strong> Room Database con migraciones automáticas</li>
-                <li><strong>CredentialManager:</strong> Gestión segura de credenciales del sistema</li>
             </ul>
         </div>
 
@@ -377,7 +377,6 @@
             <p>El desarrollador se reserva el derecho de modificar este aviso de privacidad en cualquier momento. Los cambios serán notificados a través de:</p>
             <ul>
                 <li>Actualizaciones de la aplicación</li>
-                <li>Notificaciones push (si están habilitadas)</li>
                 <li>Publicación en el repositorio oficial del proyecto</li>
             </ul>
             
@@ -397,7 +396,7 @@
                 <li><strong>Versión de la aplicación</strong></li>
             </ul>
 
-            <h3>11.2 Datos que NUNCA se transmiten</h3>
+            <h3>11.2 Datos que NUNCA se transmiten para mostrar anuncios</h3>
             <p>El contenido del usuario queda siempre fuera de este intercambio:</p>
             <ul>
                 <li>Notas, textos y títulos</li>
@@ -443,8 +442,8 @@
         </div>
 
         <div class="footer">
-            <p><strong>Última actualización:</strong> 12 de septiembre de 2026</p>
-            <p><strong>Versión del aviso:</strong> 2.0</p>
+            <p><strong>Última actualización:</strong> 24 de diciembre de 2026</p>
+            <p><strong>Versión del aviso:</strong> 2.1</p>
             <p>© 2025 Angel Garcia & Edgar Santana. Todos los derechos reservados.</p>
         </div>
     </div>
